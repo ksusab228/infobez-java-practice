@@ -1,0 +1,38 @@
+PASS unit/01 draft
+PASS unit/02 null id
+PASS unit/03 empty id
+PASS unit/04 null start
+PASS unit/05 reversed dates
+PASS unit/06 submit
+PASS unit/07 resubmit
+PASS unit/08 approve
+PASS unit/09 approve draft
+PASS unit/10 reject with 10 chars
+PASS unit/11 short reason
+PASS unit/12 reject draft
+PASS unit/13 cancel draft
+PASS unit/14 cancel completed
+PASS unit/15 complete on end date
+PASS unit/16 complete submitted
+PASS unit/17 premature completion
+PASS unit/18 stored reason
+PASS unit/A1 cancel approved
+PASS unit/A2 employee draft
+PASS unit/B1 manager message
+PASS unit/B2 employee message
+PASS unit/service query
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS data/7
+PASS data/8
+PASS data/9
+PASS data/10
+PASS data/11
+PASS data/12
+PASS data/13
+PASS data/14
+Итого: unit PASS=23, data PASS=14, FAIL=0

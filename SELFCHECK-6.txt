@@ -1,0 +1,40 @@
+PASS unit/01 personal over urgent
+PASS unit/02 high over urgent
+PASS unit/03 personal over high
+PASS unit/04 finance over urgent
+PASS unit/05 urgent
+PASS unit/06 inclusive limit
+PASS unit/07 low
+PASS unit/08 medium
+PASS unit/09 personal
+PASS unit/10 below
+PASS unit/11 above
+PASS unit/12 negative
+PASS unit/13 null
+PASS unit/A1 recurring priority
+PASS unit/A2 ordinary
+PASS unit/B1 flag true
+PASS unit/B2 flag false
+PASS unit/A3 validation first
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS data/7
+PASS data/8
+PASS data/9
+PASS data/10
+PASS data/11
+PASS data/12
+PASS data/13
+PASS data/14
+PASS data/15
+PASS data/16
+PASS data/17
+PASS data/18
+PASS data/19
+PASS data/20
+PASS data/21
+Итого: unit PASS=18, data PASS=21, FAIL=0

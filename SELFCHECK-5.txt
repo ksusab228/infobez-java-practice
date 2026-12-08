@@ -1,0 +1,44 @@
+PASS unit/01 parse
+PASS unit/02 empty
+PASS unit/03 range
+PASS unit/04 text
+PASS unit/05 four fields
+PASS unit/06 trailing field
+PASS unit/07 leading zero
+PASS unit/08 total
+PASS unit/09 total minimum
+PASS unit/10 total maximum
+PASS unit/11 average
+PASS unit/12 average integer
+PASS unit/13 average fractional
+PASS unit/14 overtime none
+PASS unit/15 overtime twice
+PASS unit/16 overtime boundary
+PASS unit/17 week at norm
+PASS unit/18 week sum 50
+PASS unit/19 week below norm
+PASS unit/A1 three days
+PASS unit/A2 top three, input unchanged
+PASS unit/B1 none
+PASS unit/B2 moderate
+PASS unit/B3 high
+PASS unit/B4 critical
+PASS data/1
+PASS data/2
+PASS data/3
+PASS data/4
+PASS data/5
+PASS data/6
+PASS data/7
+PASS data/8
+PASS data/9
+PASS data/10
+PASS data/11
+PASS data/12
+PASS data/13
+PASS data/14
+PASS data/15
+PASS data/16
+PASS data/17
+PASS data/18
+Итого: unit PASS=25, data PASS=18, FAIL=0
