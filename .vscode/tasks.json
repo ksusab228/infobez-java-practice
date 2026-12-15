@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ПР4 — Запустить калькулятор",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": ["/d", "/c", "run_calculator.bat"],
+      "options": { "cwd": "${workspaceFolder}/ПР4" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "focus": true, "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}
