@@ -1,0 +1,8 @@
+digraph C {
+graph [rankdir=LR, bgcolor="white", pad=0.2];
+node [shape=record, style=filled, fontname="Arial", color="#315595", fillcolor="#F7FAFC"];
+edge [fontname="Arial", fontsize=9, style=dashed, arrowhead=open, color="#315595"];
+app [label="{OrderCalculator|− MAX_QUANTITY: int\l− MAX_PRICE, MAX_DISCOUNT, VAT_RATE: double\l− RUSSIAN: Locale\l|+ main(args: String[]): void\l+ isValid(q: int, p: double, d: double): boolean\l+ calculateBase(q: int, p: double): double\l+ applyDiscount(base: double, discount: double): double\l+ calculateVat(discounted: double, vat: double): double\l+ calculateTotal(q: int, p: double, d: double, vat: double): double\l− validationError(q: int, p: double, d: double): String\l− calculatePercent(amount: double, percent: double): double\l− read(input: Scanner, label: String): String\l− readQuantity(input: Scanner): int\l− readDecimal(input: Scanner, label: String): double\l− printMoney(label: String, amount: double): void\l}"];
+check [label="{SelfCheck|+ main(args: String[]): void\l− expectTotal(...)\l− expectError(...)\l− run(text: String): String\l}"];
+check -> app [label="проверяет"];
+}
